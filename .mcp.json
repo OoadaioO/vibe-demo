@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "UnityMCP": {
+      "type": "http",
+      "url": "http://127.0.0.1:8080/mcp"
+    },
+    "gemini-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/Users/boxu/Documents/workspace/ai/packages/gemini-skill-demo/dist/index.js"],
+      "env": {
+        "GEMINI_API_KEY": "",
+        "GEMINI_API_BASE_URL": "",
+        "GEMINI_MODEL": ""
+      }
+    }
+  }
+}
